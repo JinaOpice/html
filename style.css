@@ -1,0 +1,33 @@
+body{
+    background-color: grey;
+    font-family: Arial;
+    
+}
+
+h1 {
+    color: orange;
+    text-align: center
+}
+
+ul {
+    list-style: none;           /* odstraní odrážky */
+    margin: 0;
+    padding: 0;
+    display: flex;              /* vodorovné zobrazení */
+    justify-content: center;    /* zarovnání na støed */
+    gap: 20px;                  /* mezery mezi položkami */
+    background-color: #333;     /* tmavé pozadí */
+    padding: 10px;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: block;
+    border-radius: 5px;
+}
+
+ul li a:hover {
+    background-color: #555;     /* efekt pøi najetí */
+}
